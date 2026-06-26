@@ -1,0 +1,9 @@
+services:
+  feature-validation-pipeline:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: feature-validation-pipeline
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
